@@ -1,4 +1,4 @@
-<code>I'm learning to lose, that's the thing they don't teach you . . .</code>
+<code>may respond late to gimmicks/ata messages. . .</code>
 
 $$\color{orange}{\text{──── ୨୧ ────}}$$
 
