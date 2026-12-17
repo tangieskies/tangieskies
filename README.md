@@ -4,7 +4,7 @@ $$\color{orange}{\text{──── ୨୧ ────}}$$
 
 ![.](https://i.pinimg.com/originals/6e/cb/2a/6ecb2abced73e345736baaf114412f9d.gif)
 
-**$$\color{darkorange}{\text{may respond late}}$$**
+<small>**$$\color{darkorange}{\text{may respond late}}$$**</small>
 **$$\color{darkorange}{\text{when it comes to gimmicks/}}$$**
 **$$\color{darkorange}{\text{ata messages (⁠´⁠-⁠﹏⁠-⁠`⁠；⁠)}}$$**
 
