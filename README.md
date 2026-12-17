@@ -2,7 +2,7 @@
 
 $$\color{orange}{\text{──── ୨୧ ────}}$$
 
-![.](https://cdn.phototourl.com/member/2026-10-25-ee171e0f-0f9e-4d21-8f68-8b50f932df6f.png)
+![.](https://i.pinimg.com/originals/6e/cb/2a/6ecb2abced73e345736baaf114412f9d.gif)
 
 **$$\color{darkorange}{\text{may respond late}}$$**
 **$$\color{darkorange}{\text{when it comes to gimmicks/}}$$**
